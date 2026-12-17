@@ -1,0 +1,22 @@
+{
+  "business_name": "Lakeside Dermatology",
+  "contact_name": "Avery Chen",
+  "contact_email": "avery.chen@lakesidederm.example",
+  "contact_phone": "+1-555-0194",
+  "industry": "Dermatology practice",
+  "website": "https://lakesidederm.example",
+  "package_name": "Practice Growth - Meta Ads and Social",
+  "tech_stack": {
+    "meta_ads": true,
+    "facebook_page": true,
+    "instagram": true,
+    "google_business_profile": false,
+    "scheduling_tool": "modmed",
+    "scheduling_tool_label": "ModMed"
+  },
+  "previous_agency": {
+    "has_previous_agency": false
+  },
+  "notes": "First campaigns should focus on new-patient consult availability. Keep scheduling access separate from clinical charts.",
+  "contract_signed_at": "2026-12-10T18:30:00Z"
+}
