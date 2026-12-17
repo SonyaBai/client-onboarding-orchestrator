@@ -1,0 +1,25 @@
+{
+  "business_name": "Summit Comfort Heating & Air",
+  "contact_name": "Jordan Hale",
+  "contact_email": "jordan.hale@summitcomfort.example",
+  "contact_phone": "+1-555-0148",
+  "industry": "Home services - HVAC",
+  "website": "https://summitcomfort.example",
+  "package_name": "Growth - Meta Ads and Local Presence",
+  "tech_stack": {
+    "meta_ads": true,
+    "facebook_page": true,
+    "instagram": true,
+    "google_business_profile": true,
+    "scheduling_tool": "servicetitan",
+    "scheduling_tool_label": "ServiceTitan"
+  },
+  "previous_agency": {
+    "has_previous_agency": true,
+    "agency_name": "Northwind Digital Partners",
+    "contact_name": "Alex Rivera",
+    "contact_email": "alex.rivera@northwind.example"
+  },
+  "notes": "First campaigns should promote seasonal tune-ups and replacement estimates across the fictional Cedar Valley service area.",
+  "contract_signed_at": "2026-12-01T15:00:00Z"
+}
